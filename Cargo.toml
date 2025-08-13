@@ -1,0 +1,19 @@
+[package]
+name = "bind2"
+version = "0.1.0"
+edition = "2024"
+
+authors = ["A4-Tacks <wdsjxhno1001@163.com>"]
+keywords = ["capture", "closure", "binding", "clone"]
+categories = ["rust-patterns"]
+description = "Generate some let statements, similar to bind, but very lightweight"
+
+license = "MIT"
+repository = "https://github.com/A4-Tacks/bind2-rs"
+readme = "README.md"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro-tool = "0.8.37"
